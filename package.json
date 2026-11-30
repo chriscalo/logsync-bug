@@ -3,6 +3,6 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@google-cloud/logging": "^9.8.3"
+    "@google-cloud/logging": "^12.3.1"
   }
 }
