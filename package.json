@@ -4,5 +4,8 @@
   },
   "dependencies": {
     "@google-cloud/logging": "^9.8.3"
+  },
+  "overrides": {
+    "protobufjs": "^6.11.6"
   }
 }
