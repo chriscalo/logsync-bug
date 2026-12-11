@@ -3,9 +3,6 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@google-cloud/logging": "^9.8.3"
-  },
-  "overrides": {
-    "protobufjs": "^6.11.6"
+    "@google-cloud/logging": "^11.4.0"
   }
 }
