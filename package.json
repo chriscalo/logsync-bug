@@ -4,5 +4,8 @@
   },
   "dependencies": {
     "@google-cloud/logging": "^11.4.0"
+  },
+  "volta": {
+    "node": "26.15.0"
   }
 }
