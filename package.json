@@ -3,7 +3,7 @@
     "start": "node index.js"
   },
   "dependencies": {
-    "@google-cloud/logging": "^11.4.0"
+    "@google-cloud/logging": "^12.4.0"
   },
   "volta": {
     "node": "26.15.0"
